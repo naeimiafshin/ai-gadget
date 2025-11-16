@@ -1,0 +1,45 @@
+[
+  {
+    "name": "ChatGPT",
+    "usage": "General AI assistant and text generation",
+    "url": "https://chat.openai.com",
+    "icon": "icons/chatgpt.png"
+  },
+  {
+    "name": "Claude",
+    "usage": "Large language model for natural language reasoning",
+    "url": "https://claude.ai",
+    "icon": "icons/claude.png"
+  },
+  {
+    "name": "Gemini",
+    "usage": "Google's multimodal AI model for text, vision and coding",
+    "url": "https://gemini.google.com",
+    "icon": "icons/gemini.png"
+  },
+  {
+    "name": "DeepSeek",
+    "usage": "Open-source LLM for high-performance reasoning",
+    "url": "https://chat.deepseek.com",
+    "icon": "icons/deepseek.png"
+  },
+  {
+    "name": "Perplexity",
+    "usage": "AI search engine with live web accuracy",
+    "url": "https://www.perplexity.ai",
+    "icon": "icons/perplexity.png"
+  },
+  {
+    "name": "Hugging Face",
+    "usage": "AI model hub with transformers and ML tools",
+    "url": "https://huggingface.co",
+    "icon": "icons/huggingface.png"
+  },
+  {
+    "name": "GitHub Copilot",
+    "usage": "AI coding assistant for developers",
+    "url": "https://github.com/features/copilot",
+    "icon": "icons/github-copilot.png"
+
+  }
+]
